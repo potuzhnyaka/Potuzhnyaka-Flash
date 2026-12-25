@@ -82,3 +82,6 @@ This project is licensed under the **MIT License** — feel free to use, modify,
 
 * Built with architecture, C++/Qt6 implementation, and documentation assistance from **Gemini (Google)**.
 
+  ## Bug report
+#My discord
+  ```TworkerPiece```
