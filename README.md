@@ -84,7 +84,7 @@ This project is licensed under the **MIT License** — feel free to use, modify,
 
 ---
 
-##🌐 My telegram channel
+## 🌐 My telegram channel
 ```https://t.me/+Mk7rCP_ytk0xN2Ji```
 
 ---
