@@ -82,8 +82,12 @@ This project is licensed under the **MIT License** — feel free to use, modify,
 
 * Built with architecture, C++/Qt6 implementation, and documentation assistance from **Gemini (Google)**.
 
+---
+
 ##🌐 My telegram channel
 ```https://t.me/+Mk7rCP_ytk0xN2Ji```
+
+---
 
 ## ⚠️Bug report
 My discord
