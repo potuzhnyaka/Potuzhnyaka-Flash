@@ -1,4 +1,4 @@
-# ⚡ Potuzhnyaka Flash (available only for Linux, windows soon)
+# ⚡ Potuzhnyaka Flash (Linux Version)
 
 A lightweight, fast, and user-friendly GUI utility built with **C++** and **Qt6** for flashing and managing Android devices via **ADB** and **Fastboot** on Linux — without memorizing long terminal commands.
 
@@ -82,6 +82,10 @@ This project is licensed under the **MIT License** — feel free to use, modify,
 
 * Built with architecture, C++/Qt6 implementation, and documentation assistance from **Gemini (Google)**.
 
+##🌐 My telegram channel
+```https://t.me/+Mk7rCP_ytk0xN2Ji```
+
 ## ⚠️Bug report
 My discord
   ```TworkerPiece```
+  or my tg channel private message
