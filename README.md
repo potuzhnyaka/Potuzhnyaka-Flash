@@ -77,3 +77,8 @@ Flashing firmware images and unlocking/locking the bootloader carries inherent r
 ## 📄 License
 
 This project is licensed under the **MIT License** — feel free to use, modify, and distribute it.
+
+## 🙏 Acknowledgments
+
+* Built with architecture, C++/Qt6 implementation, and documentation assistance from **Gemini (Google)**.
+
