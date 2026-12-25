@@ -14,7 +14,7 @@ CommandRunner::CommandRunner(QObject *parent) : QObject(parent) {
 
     connect(process, &QProcess::readyReadStandardError, this, [this]() {
         QString err = QString::fromUtf8(process->readAllStandardError()).trimmed();
-        // Фильтруем стандартный запрос пароля от sudo -S, чтобы не засорять лог
+        
         if (!err.isEmpty() && !err.contains("[sudo] password")) {
             emit outputReceived(err, "#ffb74d");
         }
