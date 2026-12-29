@@ -55,7 +55,7 @@ sudo dnf install -y gcc-c++ cmake qt6-qtbase-devel
 ### 2. Compile
 
 ```bash
-git clone https://github.com
+git clone https://github.com/potuzhnyaka/Potuzhnyaka-Flash
 cd Potuzhnyaka-Flash
 cmake -B build && cmake --build build -j\$(nproc)
 ```
